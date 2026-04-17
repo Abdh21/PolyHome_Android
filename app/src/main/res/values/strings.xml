@@ -1,0 +1,76 @@
+<resources>
+    <string name="app_name">PolyHome</string>
+
+    <!-- Login -->
+    <string name="subtitle_login">Votre maison connectée</string>
+    <string name="hint_login">Login</string>
+    <string name="hint_password">Mot de passe</string>
+    <string name="btn_connect">Se connecter</string>
+    <string name="btn_create_account">Créer un compte</string>
+
+    <!-- Register -->
+    <string name="title_register">Créer un compte</string>
+    <string name="btn_register">S\'inscrire</string>
+
+    <!-- Houses -->
+    <string name="title_houses">Mes maisons</string>
+    <string name="title_house">Maison %d</string>
+    <string name="role_owner">Propriétaire</string>
+    <string name="role_guest">Invité</string>
+
+    <!-- Devices -->
+    <string name="btn_manage_guests">Gérer les invités</string>
+    <string name="btn_vacation_mode">Mode Vacances</string>
+    <string name="label_shutters">Volets</string>
+    <string name="btn_open_all">Tout ouvrir</string>
+    <string name="btn_close_all">Tout fermer</string>
+    <string name="label_garage">Garage</string>
+    <string name="btn_open_garage">Ouvrir garage</string>
+    <string name="btn_close_garage">Fermer garage</string>
+    <string name="label_modes">Modes</string>
+    <string name="btn_night_mode">Mode Nuit</string>
+    <string name="btn_day_mode">Mode Jour</string>
+    <string name="label_filter">Filtrer</string>
+    <string name="btn_filter_all">Tous</string>
+    <string name="btn_filter_shutters">Volets</string>
+    <string name="btn_filter_lights">Lumières</string>
+    <string name="btn_filter_garage">Garage</string>
+
+    <!-- Toast messages -->
+    <string name="toast_night_mode">Mode Nuit activé</string>
+    <string name="toast_day_mode">Mode Jour activé</string>
+    <string name="toast_open_all">Tous les volets ouverts</string>
+    <string name="toast_close_all">Tous les volets fermés</string>
+
+    <!-- Dialog garage -->
+    <string name="dialog_open_garage">Voulez-vous vraiment ouvrir le garage ?</string>
+    <string name="dialog_close_garage">Voulez-vous vraiment fermer le garage ?</string>
+    <string name="btn_confirm">Confirmer</string>
+    <string name="btn_cancel">Annuler</string>
+
+    <!-- Guests -->
+    <string name="title_guests">Gestion des accès</string>
+    <string name="hint_guest_login">Login de l\'invité</string>
+    <string name="btn_add_guest">Ajouter un invité</string>
+    <string name="label_current_guests">Invités actuels</string>
+    <string name="btn_remove_guest">Retirer</string>
+
+    <!-- Vacation -->
+    <string name="title_vacation">Mode Vacances</string>
+    <string name="label_departure">Date de départ</string>
+    <string name="label_return">Date de retour</string>
+    <string name="text_no_date">Aucune date sélectionnée</string>
+    <string name="btn_activate_vacation">Partir en vacances</string>
+    <string name="btn_return_vacation">Retour de vacances</string>
+    <string name="departure_date_label">Départ : %s</string>
+    <string name="return_date_label">Retour : %s</string>
+    <string name="toast_no_departure">Choisissez une date de départ</string>
+    <string name="toast_no_return">Choisissez une date de retour</string>
+    <string name="toast_vacation_activated">Bon voyage ! Départ le %s</string>
+    <string name="toast_return_activated">Bienvenue ! Retour le %s</string>
+
+    <!-- Content descriptions -->
+    <string name="desc_logo">Logo PolyHome</string>
+    <string name="desc_house_icon">Icône maison</string>
+    <string name="desc_device_icon">Icône périphérique</string>
+</resources>
